@@ -1,0 +1,2 @@
+profissão: empresario, dono de uma loja de moto com mecanica roupas a venda em on road/off road
+profissoes: nao quero ser professor
